@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日志管理 · 单机可视化</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">L</span>
+        <div class="brand-text">
+          <h1>日志管理</h1>
+          <p>终端录入 · 单机可视化</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" id="reloadBtn" class="btn primary" title="重新加载 logs.js 中的最新数据">↻ 读取最新</button>
+        <button type="button" id="themeBtn" class="btn ghost" title="切换深浅主题">◐ 深色</button>
+      </div>
+    </header>
+
+    <section class="stats" id="stats">
+      <div class="stat-card">
+        <span class="stat-label">日志总数</span>
+        <strong class="stat-value" id="statTotal">0</strong>
+        <span class="stat-sub">当前数据文件全部记录</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">版本数量</span>
+        <strong class="stat-value" id="statVersions">0</strong>
+        <span class="stat-sub">去重后的版本号</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">筛选结果</span>
+        <strong class="stat-value accent" id="statShown">0</strong>
+        <span class="stat-sub">符合当前条件</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">最新记录</span>
+        <strong class="stat-value small" id="statLatest">--</strong>
+        <span class="stat-sub" id="statLatestVer">暂无数据</span>
+      </div>
+    </section>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="panel-title">
+          <h2>筛选与工具</h2>
+          <button type="button" id="resetBtn" class="text-btn">清空条件</button>
+        </div>
+
+        <div class="keybox">
+          <h3><span class="key-icon">◈</span> 加密日志密钥</h3>
+          <p id="keyHint">正在检查加密日志…</p>
+          <div class="key-row">
+            <input type="password" id="keyInput" placeholder="输入日志密钥" autocomplete="off">
+            <button type="button" id="unlockBtn" class="btn primary small-btn">解锁</button>
+          </div>
+          <button type="button" id="lockBtn" class="text-btn" hidden>清除密钥并重新锁定</button>
+        </div>
+
+        <div class="field">
+          <label for="q">全局搜索</label>
+          <input type="search" id="q" placeholder="标题 / 内容 / 版本号 / 编号" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="fTitle">标题包含</label>
+          <input type="text" id="fTitle" placeholder="按标题关键词筛选" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="fContent">内容包含</label>
+          <input type="text" id="fContent" placeholder="按日志正文筛选" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="fVersion">版本号</label>
+          <select id="fVersion"><option value="">全部版本</option></select>
+        </div>
+        <div class="field">
+          <label for="sortBy">排序方式</label>
+          <select id="sortBy">
+            <option value="time-desc">时间：新 → 旧</option>
+            <option value="time-asc">时间：旧 → 新</option>
+            <option value="ver-desc">版本号：降序</option>
+            <option value="ver-asc">版本号：升序</option>
+            <option value="title">标题：按拼音</option>
+            <option value="length">内容：字数多 → 少</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>展示视图</label>
+          <div class="segmented" id="viewSwitch">
+            <button type="button" data-view="card" class="active">卡片</button>
+            <button type="button" data-view="timeline">时间线</button>
+          </div>
+        </div>
+
+        <div class="side-section">
+          <h3>版本分布</h3>
+          <div id="chart" class="chart"></div>
+        </div>
+
+        <div class="side-section">
+          <h3>导出当前结果</h3>
+          <div class="export-row">
+            <button type="button" id="exportCsv" class="btn ghost small-btn">CSV</button>
+            <button type="button" id="exportJson" class="btn ghost small-btn">JSON</button>
+          </div>
+        </div>
+
+        <p class="hint">数据来自同目录的 <code>logs.js</code>，由终端 <code>log_manager.py</code> 写入。加密日志的内容以密文存储，密钥只在本页内存中使用、不会保存；解锁后可照常按内容筛选。新增日志后点右上角「读取最新」即可同步。</p>
+      </aside>
+
+      <main class="content">
+        <div class="list-head">
+          <h2 id="listTitle">全部日志</h2>
+          <span class="badge" id="countBadge">0 条</span>
+        </div>
+        <div id="logList" class="log-grid"></div>
+        <div id="empty" class="empty" hidden>
+          <div class="empty-icon">◌</div>
+          <h3 id="emptyTitle">没有符合条件的日志</h3>
+          <p id="emptyDesc">试试调整筛选条件，或点击「清空条件」。</p>
+        </div>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <span>单机日志管理 · 数据仅保存在本机</span>
+      <span>贾智宸</span>
+    </footer>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-mask" data-close="1"></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="ver-chip" id="modalVer"></span>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button type="button" class="close-btn" id="modalClose" aria-label="关闭">×</button>
+      </div>
+      <div class="modal-meta" id="modalMeta"></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn ghost small-btn" id="copyBtn">复制内容</button>
+        <button type="button" class="btn primary small-btn" data-close="1">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="logs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
