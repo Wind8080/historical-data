@@ -543,6 +543,7 @@
 
   function init() {
     var theme = 'light';
+    toast("The data has been undated")
     try { theme = localStorage.getItem('log-theme') || 'light'; } catch (e) { /* ignore */ }
     applyTheme(theme);
     state.logs = getLogs();
