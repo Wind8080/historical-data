@@ -1,7 +1,7 @@
 /* ============================================================
  * logs.js —— 日志数据文件，由 log_manager.py 自动生成
  * 请勿手动编辑；index.html 通过 <script> 标签读取本文件。
- * 共 17 条日志（9 条加密）    最后更新：2026-12-19 15:23:59
+ * 共 18 条日志（10 条加密）    最后更新：2026-12-19 17:40:00
  */
 window.LOG_DATA = [
   {
@@ -156,6 +156,17 @@ window.LOG_DATA = [
     "created_at": "2026-12-18 15:23:57",
     "encrypted": true,
     "salt": "0f2dda8a3bed866fdd70ae73b9a1274e",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0018",
+    "version": "1.3.0",
+    "title": "关于本站即将扩展范围的通知",
+    "content": "l+j3+iiqd+M0BnerwZI+n1o25qU6OsWHhbnxfxAvKZLGYIJIluXvK5cu9T46ylhmPsCSEq3ENH0haj3VzkJ2l3IVs2CQqW6qfu4b1XsrRusJbMn782ASNxjjGkUYwfF8KYP7+/ukgj09rf2y",
+    "created_at": "2026-12-19 17:39:55",
+    "encrypted": true,
+    "salt": "e1a47624f02e69639415144db652f367",
     "iter": 100000,
     "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
   }
