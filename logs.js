@@ -1,7 +1,7 @@
 /* ============================================================
  * logs.js —— 日志数据文件，由 log_manager.py 自动生成
  * 请勿手动编辑；index.html 通过 <script> 标签读取本文件。
- * 共 18 条日志（10 条加密）    最后更新：2026-12-19 17:40:00
+ * 共 24 条日志（16 条加密）    最后更新：2026-12-25 20:06:31
  */
 window.LOG_DATA = [
   {
@@ -167,6 +167,72 @@ window.LOG_DATA = [
     "created_at": "2026-12-19 17:39:55",
     "encrypted": true,
     "salt": "e1a47624f02e69639415144db652f367",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0019",
+    "version": "1.3.2612",
+    "title": "蔡老师截获的纸条",
+    "content": "G+190wl/2LFTONAo7pVHtSVgJEUX1Uv8lLOSR6zfNXFc1q2EtjLFZjrjBAfxPVZl503bfDNry0FJP/uAetjM3+1SEtChD69pE7/CLs/oAUFPovLhxegA+i9N4ogK89mOxqcDLPN9WEVlMgpMaBc6ddtEjcpAZM/5f7nLkWlevtLI9NZZQ12K+oRJVtT7wcwoKsN/frZJdnm4SkZnGSaJwEamVfmZGEaZMdxXxg77UW7ZKOViXbNxz0aTmybOixzeVlv0LzNml8rbd5InLHirCvbNTD4WNoE2dWa+Vz6HnRYnP6D7We+n/mRMAKBdDaXDTywjnB3ssXxi6t4i9rFyC/RvCArKzJJ8miPKXNMCp5RMqt43AXu+V9utrKwJx1X7ijfeO+jN5jsAAGc9DhfJZzbmLxWe+msY4XJXHd4BGUuGflhoXFqzll4SmD49g+k7g4UmwTR0vtooBo9SJZKdydE6uLsMZIAfkxRmdTP57VX5PnQyGeP7SPAR0rLVIa+7exs3BynpS1iyXNOu5u/csAz8Rh126gzmgD1YNoCntn5fkgnGOnHHXKKsxb3ANigP3ykR5zRQHgF9EPKVa6/AAHGwYN1FLhgLNWzEPksEsi986k19TNP3J/MCOrXBkvOKCWfF+vzLAUfkFMNWV0Jvxjso/lFhW7HSFKfEXzmMbyJD",
+    "created_at": "2026-12-25 19:47:06",
+    "encrypted": true,
+    "salt": "cceab0931ea5630cb62d2d4650254c29",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0020",
+    "version": "1.3.2612",
+    "title": "负重跑",
+    "content": "9SZ+RIWw3HDnoAlOwXQfW1SNFDAPZgZ0oKjXPPtCiH0EtlS32kb0DgOlRMxGoXzDA0RbxkdES/iRkvYV8ALrWQv0adPdoGgVBqmr6aQFV6eeWQYOIiMwUo30WsuSBusMdf5YM+SaDbR+IIqyDF+ysOpA8bIaOWyX9Mw/2AWRm92kTtFBDVWlRJGCDjh03cFI3Ra7h+Yn4QLCNtsd3i0rZ8ZSMZI3jyf8dImx1KioyKx8A676nO5OrwH6o/pGrHJtQbPipaeANCC+Gg2NuZlM69e36Uj9Itbu/LtIG3b6EXNoqM4b5ryRCR2Fh8AB7+0d1ZU6XeXc2kJ5RXQH/zLBOHFATnCQaN4C+PjCiA1XcKrJg12EqAFGOwT2KKegO/3/HufZTleejzD1+pYnFAEUXqgLXwbQ/2pwXnKFLu5ajhd+u54=",
+    "created_at": "2026-12-25 19:55:30",
+    "encrypted": true,
+    "salt": "9c7793f310704ffed1ed7fe6da9e3c9f",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0021",
+    "version": "1.3.2612",
+    "title": "年级大会",
+    "content": "ClM6Ytc2WEMEpa4C9BG+bNBuP3NJ4/o8COjrnwHstGYnoIh5Y3AFB20w26LJnmCpTSJ8uToQwEPNuN+v7dpCIoYBoqVS7Jvk/hpwqws4qAw0TeEX+IY76Hbf+TQHM4fmZgwOnbhSDR1GS9u7aHAXh9v/oQ4t1+xpmqFTZEHVBx2wiPhTXQ9A5OICpekLMPJCQKLfx/eGnzF/N0g=",
+    "created_at": "2026-12-25 19:57:24",
+    "encrypted": true,
+    "salt": "cd7178a42a88e247b175f58aec23643a",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0022",
+    "version": "1.3.2612",
+    "title": "拉黑板",
+    "content": "Sj0MRvPkm88P0Dk+kFHfd1qBhQbaKu/u/Nl5ED3a/HqTDkALDRZAws+Fi2rAjYiPSnHRBDOTUiLhAs9DbWF0BiIamcTNam/SpPj1yXucVgpzviCNivnM+ZxImLSA5y5bkzxgbhp9B8SHWaU2HXeKcKwrflQZiNrC11rjg9pC6nrbvtPvraJc8y36LO9UA5b2J3yfM+Os9jVCIosaBYfD5lXtQQui5UY3mSwMurn2OJ1K+MFhTy+jJgcj7ASD6gV1EvSM/0WPavD/0wWJUDZeZQpPM8s=",
+    "created_at": "2026-12-25 20:00:29",
+    "encrypted": true,
+    "salt": "5dab2bc2915e2a3148632f524ce44c92",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0023",
+    "version": "1.3.2612",
+    "title": "市里领导要来学校",
+    "content": "Aduhz0wZJefQpzc5mmtmkYgE3zxq10vt/XBQdf6cXuQ42zM1zvAcXcvA+7x/SbjsGYilV/yiqXrJjs42L7C6bR+F5VHoxE3gBoL0mWRfBFyYT2X7E7qIanyA8A8JZdfPWRliJ1J3qpN2bOHhtx+68RtgFKjTHE5ypFZ51JhnisCDa7EGOyCzGXUdc6U9XfE=",
+    "created_at": "2026-12-25 20:04:07",
+    "encrypted": true,
+    "salt": "46f809a5dd7e2ba707760fe21131f518",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0024",
+    "version": "1.3.2612",
+    "title": "领导在学校",
+    "content": "hGzZj7ZqJpgKlBj5NpWOAKXfLzGctQqGan4zXHuJ5nOIkVRgXs/qsqSMfovDkOHEuMNBJUXFXpqNHMIrKx4LXXfwT1K1J8vOB7qnZIFHzn50sFa1RFQp6l8VPD0CfbYZckv8P84F7bloSRiwKqplFBER1mnagKyqvG0GCmB2bPwOtVmRcl3LWYo8fqRmEtLutSiqvAA9asE8S9xJalS95EZM4+n9IpA4mk3zR8Rq8c/+Yw2hao5CU557pGpeftmjoDZ5md6fwBu92q8o8cIbaRxjQamlId4SGSWQiTE=",
+    "created_at": "2026-12-25 20:06:29",
+    "encrypted": true,
+    "salt": "f94d0b66c1fc95664b3206ddd4ae2566",
     "iter": 100000,
     "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
   }
