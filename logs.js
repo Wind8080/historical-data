@@ -1,7 +1,7 @@
 /* ============================================================
  * logs.js —— 日志数据文件，由 log_manager.py 自动生成
  * 请勿手动编辑；index.html 通过 <script> 标签读取本文件。
- * 共 24 条日志（16 条加密）    最后更新：2026-12-25 20:06:31
+ * 共 29 条日志（18 条加密）    最后更新：2026-12-26 09:21:08
  */
 window.LOG_DATA = [
   {
@@ -235,5 +235,48 @@ window.LOG_DATA = [
     "salt": "f94d0b66c1fc95664b3206ddd4ae2566",
     "iter": 100000,
     "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0025",
+    "version": "1.3.2612",
+    "title": "明天会更好",
+    "content": "WjDR0B70LKG6rQqfvn8rXYfCoU7TRXFrf1keY8nVPfV160s8+AUMEX42Ibe7r69bzl4QWcS+mTM2YgW/D677Rn0hHQqvkwf3qyujlbeDmPQ0SBiG6g==",
+    "created_at": "2026-12-26 09:09:53",
+    "encrypted": true,
+    "salt": "dca5594b8102e50b807c652261b2219e",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0026",
+    "version": "1.3.2612",
+    "title": "元旦晚会排练",
+    "content": "JN3Y/WXX9V+8dAhLr15ZbVcGMQQdpEsNkZatcIoifwxiDP4aVl0c9f+DS63DzJ+x5BgPtSZplygcBGkM7TQq56I4yWXZtGosJYWGvIE4/1Vck1XdBYcJkSYAkW7tX4ThQB1x9ixVuLFsLMSmQ1PeShuN62DjxHpQjjI=",
+    "created_at": "2026-12-26 09:11:30",
+    "encrypted": true,
+    "salt": "ff87e1333807ec66e73c374c8ad8544b",
+    "iter": 100000,
+    "algo": "PBKDF2-HMAC-SHA256/KDF-HMAC-CTR-XOR-v1"
+  },
+  {
+    "id": "L0027",
+    "version": "1.3.2612",
+    "title": "好大的雾",
+    "content": "众所众知在我们学校朝北望去是可以看到叶榭的，可是今天这个雾已经大到连大居都看不见了，整个上海市的AQI都很差",
+    "created_at": "2026-12-26 09:14:13"
+  },
+  {
+    "id": "L0028",
+    "version": "1.3.2612",
+    "title": "不是说不能串班吗？",
+    "content": "刚说过不能串班，也没有说遇到串班的人怎么办，什么时候出一个一件举报的按钮，我真服了这到底对谁有好处？目前没见过除了叶老师谁管过别的班的人串班",
+    "created_at": "2026-12-26 09:18:07"
+  },
+  {
+    "id": "L0029",
+    "version": "1.3.2612",
+    "title": "班级目前的关系概述",
+    "content": "截止26年12月24日，我班关系如下：分包思想听过吗？一群人与另一群人虽然同伴但像是从没认识过，现在应该是在王多元一体文化发展，目前还是纯女，纯男，男女混这三大类，男女混目前势力强大，飞速发展",
+    "created_at": "2026-12-26 09:21:05"
   }
 ];
